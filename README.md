@@ -1,162 +1,141 @@
 <div align="center">
 
-# 🌸 BLOOM — The Art of Flowers
+<br />
 
-### *Let Your Feelings Bloom.*
+<sub>A &nbsp; D I G I T A L &nbsp; M A I S O N &nbsp; P R O D U C T I O N</sub>
 
-**A cinematic luxury floral boutique experience crafted with Next.js App Router, GSAP, Lenis, Tailwind CSS & Google Flow AI.**
+# B &nbsp; L &nbsp; O &nbsp; O &nbsp; M
+### *T H E &nbsp;&nbsp; A R T &nbsp;&nbsp; O F &nbsp;&nbsp; F L O W E R S*
 
-[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)](https://tailwindcss.com/)
-[![GSAP](https://img.shields.io/badge/GSAP-ScrollTrigger-88CE02?style=for-the-badge&logo=greensock&logoColor=black)](https://gsap.com/)
-[![Google Flow AI](https://img.shields.io/badge/Assets-Google_Flow_AI-C5A46D?style=for-the-badge&logo=google&logoColor=white)](https://labs.google/fx/tools/flow)
+<br />
 
-*Every swipe unlocks a floral universe. Every scroll feels like a luxury floral commercial.*
+*"Let Your Feelings Bloom."*
+
+<br />
+
+<img src="public/assets/story/garden.webp" alt="BLOOM — Opening Cinema Frame" width="100%" />
+
+<br />
+
+`NEXT.JS 16` &nbsp;·&nbsp; `GSAP & SCROLLTRIGGER` &nbsp;·&nbsp; `LENIS` &nbsp;·&nbsp; `TAILWIND CSS` &nbsp;·&nbsp; `GOOGLE FLOW AI`
+
+<br />
+
+---
 
 </div>
 
----
+## 🎞️ &nbsp; T H E &nbsp;&nbsp; L O G L I N E
 
-## ✨ Experience Overview
+> **Every swipe unlocks a floral universe. Every scroll feels like a luxury floral commercial.**
+>
+> **BLOOM** is not a store—it is an interactive fashion film built for the browser. Crafted with editorial serif typography, 1080p scroll-scrubbed macro cinematography, 48 individually isolated floating petals, and a tactile bouquet atelier.
 
-**BLOOM** is an editorial, reel-ready luxury frontend showcase designed around tactile motion, botanical storytelling, and couture visual craft. Rather than a conventional e-commerce grid, every section behaves like an interactive fashion film—combining custom studio-lit floral photography, a scroll-scrubbed 1080p blooming macro rosebud video, and choreographed GSAP timelines.
-
-### 🎬 Key Interactive Chapters
-
-| Chapter | Experience & Motion Craft |
-| :--- | :--- |
-| **00 · Blooming Intro Preloader** | A 2.5s animated rosebud unfolds petal-by-petal into the `BLOOM` wordmark while preloading hero and adjacent bouquets. |
-| **01 · Six Floral Universes & Petal Storm** | Full-screen floating bouquets (65–80vh) over oversized editorial typography. Swiping, dragging, clicking arrows, or pressing keyboard arrows unleashes a **3-layer individual petal vortex**, morphing the entire color world in a coordinated 1.45s GSAP timeline. |
-| **02 · Scroll-Controlled Rosebud Bloom** | A pinned 1080p macro rosebud video scrubbed forward and backward with scroll progress (*"Beautiful things take time to bloom."*), followed by a 4-chapter parallax brand story. |
-| **03 · Pinned Horizontal Collection** | Vertical scrolling glides seamlessly through 6 full-screen editorial compositions (*"Six flowers. Infinite feelings."*). |
-| **04 · Interactive Bouquet Atelier & Gift Wrapping** | Select photorealistic isolated stems to arc them into the vessel with petal bursts—then trigger **Wrap My Bouquet** for a folding cotton-paper animation, satin ribbon bow, and personalized *"Wrapped with love."* gift tag across 3 luxury wrap styles. |
-| **05 · Editorial Finale & Growing Footer** | Floriography (*Language of Flowers*), 6 Occasion Campaigns, a scroll-driven **Petal Waterfall** (*"Let life bloom."*), the 6-bouquet Grand Finale, and a giant `bloom.` footer with flowers growing into view. |
+<br />
 
 ---
 
-## 🎨 Design System & Art Direction
+## 🎬 &nbsp; T H E &nbsp;&nbsp; S C R E E N P L A Y
 
-### Core Luxury Palette
+### `PROLOGUE` — *The Awakening*
+A crimson rosebud unfolds petal-by-petal inside a darkened frame, revealing the **BLOOM** title card as the opening curtain lifts.
 
-| Token | Hex | Role |
-| :--- | :--- | :--- |
-| **Maison Burgundy** | `#792B43` | Primary brand depth, luxury CTAs & accents |
-| **Silk Blush** | `#ECA8BA` | Poetic italic highlights & romantic warmth |
-| **Archival Ivory** | `#FFF8F1` | Primary editorial typography & paper surfaces |
-| **Botanical Green** | `#52634B` | Organic stem balance & sage linen wrapping |
-| **Gilded Gold** | `#C5A46D` | Chapter eyebrows, Hairlines, BorderBeam & trim |
+### `ACT I` — *The Petal Storm*
+Giant floating bouquets command the screen behind oversized editorial type. Every swipe, drag, or keystroke unleashes a **3-layer parallax petal vortex**—sweeping across the viewport to transform the entire color world in 1.45 seconds.
 
-### Typography
-- **Display / Editorial Serif**: `Cormorant Garamond` — expressive luxury headlines, italicized poetry, oversized background wordmarks.
-- **UI / Body Sans**: `Manrope` — crisp micro-labels, tracked uppercase eyebrows, and readable editorial captions.
+### `ACT II` — *Beautiful Things Take Time to Bloom*
+The camera pins on an ultra-macro rosebud. Your scroll becomes the film reel—unfolding real velvet petals forward, reversing backward, and pausing in stillness the instant you stop.
 
-### The Six Floral Universes
+<div align="center">
+  <img src="public/assets/story/dew.webp" alt="Act II — Morning Dew" width="48%" />
+  &nbsp;
+  <img src="public/assets/story/wrapping.webp" alt="Act IV — Silk & Cotton" width="48%" />
+</div>
 
-| # | Universe | Palette | Poetic Meaning | Signature Quote |
-| :---: | :--- | :--- | :--- | :--- |
-| **01** | **Eternal Roses** | `#590D22` · `#A4133C` · `#FFB3C1` | Love | *"Love in full bloom."* |
-| **02** | **Peony Dreams** | `#B76E79` · `#ECA8BA` · `#FFF0F5` | Romance | *"Softness in every petal."* |
-| **03** | **Golden Sunshine** | `#C98B19` · `#F8C537` · `#FFF1B8` | Happiness | *"Send a little sunshine."* |
-| **04** | **Lavender Whisper** | `#493267` · `#9676BA` · `#E8DDF5` | Calm | *"Beauty in the quiet."* |
-| **05** | **Ivory Elegance** | `#52634B` · `#DCDDC9` · `#FFF9EE` | Elegance | *"Purity in every bloom."* |
-| **06** | **Tulip Symphony** | `#D85C55` · `#FFA98E` · `#FFE5D5` | Affection | *"Every moment deserves flowers."* |
+### `ACT III` — *Six Flowers. Infinite Feelings.*
+Vertical scroll glides horizontally across six full-screen editorial compositions—each a living perfume commercial with ribbons, numbers, and drifting petals.
 
----
+### `ACT IV` — *The Bespoke Atelier*
+Six isolated botanical stems surround an empty vessel. Tap a flower to watch it arc smoothly into your bouquet with a burst of petals—then trigger **Wrap My Bouquet** to fold archival cotton paper, tie a satin bow, and reveal *"Wrapped with love."*
 
-## 🛠️ Tech Stack & Architecture
+### `ACT V` — *Let Life Bloom*
+Floriography (*The Language of Flowers*), six Occasion Campaigns, a scroll-driven **Petal Waterfall**, a six-bouquet Grand Finale, and a monumental **`bloom.`** sign-off as flowers grow into view.
 
-- **Framework**: Next.js 16 (App Router, Turbopack), React 19, TypeScript
-- **Styling & UI Craft**: Tailwind CSS v4, custom Magic UI & React Bits inspired micro-primitives (`ShimmerButton`, `BorderBeam`, `BlurText`, `FloralMarquee`)
-- **Motion & Smooth Scroll**: GSAP + ScrollTrigger, Lenis Smooth Scroll, GPU-composited transforms, `prefers-reduced-motion` fallbacks & offscreen particle pausing
-- **AI Visual & Media Pipeline**:
-  - **Google Flow AI** (`Nano Banana Pro` for 2K studio bouquets, isolated stems, separated petal sheets, brand story photography & wrapped states; `Omni 1.2 Flash` for the 1080p macro rosebud bloom video)
-  - **Sharp Asset Processor** (`scripts/process-assets.mjs`): Flood-fill studio background & floor-shadow removal, edge color decontamination, and connected-component extraction isolating **48 individual petals** (8 per universe)
-  - **Automated 9:16 Showcase Reel Pipeline** (`scripts/record-reel.mjs` + `scripts/compose-audio.mjs`): Playwright + FFmpeg full-bleed `1080×1920` Director's Cut with custom cue-synced stereo soundtrack
+<br />
 
 ---
 
-## 📁 Project Structure
+## 🌹 &nbsp; S T A R R I N G &nbsp;&nbsp; ( T H E &nbsp; S I X &nbsp; U N I V E R S E S )
 
-```text
-bloom/
-├── public/assets/
-│   ├── bouquets/        # 6 transparent WebP studio bouquets
-│   ├── flowers/         # 6 transparent WebP isolated stems
-│   ├── petals/          # 48 isolated individual petal WebPs (6 folders × 8 petals)
-│   ├── story/           # 4 editorial brand story scenes (16:9 WebP)
-│   ├── wrapping/        # 3 transparent WebP gift-wrapped bouquets
-│   └── videos/          # 1080p macro rosebud blooming video (rose-bloom.mp4)
-├── scripts/
-│   ├── process-assets.mjs   # Studio cutout, shadow cleanup & petal extractor
-│   ├── record-reel.mjs      # 9:16 vertical Director's Cut Playwright capture
-│   └── compose-audio.mjs    # Cue-synced stereo ambient soundtrack synthesizer
-├── reel-output/
-│   └── BLOOM-Showcase-Reel-9x16.mp4   # Mastered 1080×1920 H.264 showcase reel
-└── src/
-    ├── app/
-    │   ├── layout.tsx       # Cormorant Garamond + Manrope Google Fonts & metadata
-    │   ├── globals.css      # Brand tokens, grain overlay, GPU helpers & keyframes
-    │   └── page.tsx         # Full orchestrated BLOOM experience
-    ├── data/
-    │   └── bloomData.ts     # All 6 universes, palettes, story chapters & occasions
-    └── components/
-        ├── SmoothScroll.tsx
-        ├── IntroPreloader.tsx
-        ├── Navbar.tsx
-        ├── HeroFloralUniverses.tsx
-        ├── ScrollBloomStory.tsx
-        ├── HorizontalCollection.tsx
-        ├── BouquetBuilder.tsx
-        ├── EditorialSections.tsx
-        ├── AnimatedFooter.tsx
-        └── ui/AnimatedPrimitives.tsx
-```
+<div align="center">
+
+| 01 · Eternal Roses | 02 · Peony Dreams | 03 · Golden Sunshine |
+| :---: | :---: | :---: |
+| <img src="public/assets/bouquets/roses.webp" alt="Eternal Roses" height="210" /> | <img src="public/assets/bouquets/peonies.webp" alt="Peony Dreams" height="210" /> | <img src="public/assets/bouquets/sunflowers.webp" alt="Golden Sunshine" height="210" /> |
+| *"Love in full bloom."* | *"Softness in every petal."* | *"Send a little sunshine."* |
+
+| 04 · Lavender Whisper | 05 · Ivory Elegance | 06 · Tulip Symphony |
+| :---: | :---: | :---: |
+| <img src="public/assets/bouquets/lavender.webp" alt="Lavender Whisper" height="210" /> | <img src="public/assets/bouquets/lilies.webp" alt="Ivory Elegance" height="210" /> | <img src="public/assets/bouquets/tulips.webp" alt="Tulip Symphony" height="210" /> |
+| *"Beauty in the quiet."* | *"Purity in every bloom."* | *"Every moment deserves flowers."* |
+
+</div>
+
+<br />
 
 ---
 
-## 🚀 Getting Started
+## 🎨 &nbsp; C O L O R &nbsp;&nbsp; G R A D I N G &nbsp;&nbsp; & &nbsp;&nbsp; T Y P O G R A P H Y
+
+<div align="center">
+
+| `BURGUNDY` | `BLUSH` | `IVORY` | `BOTANICAL` | `GOLD` |
+| :---: | :---: | :---: | :---: | :---: |
+| `#792B43` | `#ECA8BA` | `#FFF8F1` | `#52634B` | `#C5A46D` |
+
+**Titles** · `Cormorant Garamond` &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; **Subtitles & UI** · `Manrope`
+
+</div>
+
+<br />
+
+---
+
+## 📽️ &nbsp; P R I V A T E &nbsp;&nbsp; S C R E E N I N G &nbsp;&nbsp; ( R U N &nbsp; L O C A L L Y )
 
 ```bash
-# 1. Install dependencies
 npm install
-
-# 2. Run the development server
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open **`http://localhost:3000`** — *best experienced with smooth scrolling & sound on the 9:16 Director's Cut reel.*
 
-### Optional Production & Reel Commands
-
-```bash
-# Build for production
-npm run build
-
-# Re-process raw studio assets into clean transparent WebPs & isolated petals
-node scripts/process-assets.mjs
-
-# Re-capture the 9:16 vertical showcase reel & cue-synced soundtrack
-node scripts/record-reel.mjs
-node scripts/compose-audio.mjs
-```
-
----
-
-## ⚡ Performance & Accessibility
-
-- **Smart Asset Preloading**: Hero and adjacent floral universe bouquets preload immediately; secondary sections lazy-load smoothly.
-- **Zero-Bloat Transparency**: All studio assets are compressed into alpha-preserved WebP with decontaminated edges.
-- **Offscreen Pausing**: `IntersectionObserver` pauses hero petal drift tweens when scrolled out of view.
-- **Reduced Motion**: Respects `prefers-reduced-motion: reduce` across Lenis, GSAP timelines, and CSS animations.
+<br />
 
 ---
 
 <div align="center">
 
-*Good things grow with love.* 🌸
+### E N D &nbsp;&nbsp; C R E D I T S
 
-**BLOOM — The Art of Flowers**
+| Role | Craft |
+| :--- | :--- |
+| **Directed & Engineered With** | Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 |
+| **Motion Choreography** | GSAP · ScrollTrigger · Lenis Smooth Scroll · Custom Micro-Primitives |
+| **Visuals & 1080p Macro Film** | Google Flow AI (`Nano Banana Pro` & `Omni 1.2 Flash`) |
+| **Alpha Cutouts & 48 Petals** | Automated Sharp Studio Pipeline (`scripts/process-assets.mjs`) |
+| **9:16 Director's Cut Reel** | Playwright · FFmpeg · Custom Cue-Synced Stereo Score |
+
+<br />
+
+<img src="public/assets/story/studio.webp" alt="BLOOM — The Atelier" width="76%" />
+
+<br />
+<br />
+
+# bloom.
+<sub>*F I N &nbsp; · &nbsp; "Good things grow with love."*</sub>
+
+<br />
 
 </div>
